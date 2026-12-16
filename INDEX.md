@@ -17,6 +17,8 @@ Small Systems Lab (SSL) ecosystem. Start at [`README.md`](README.md) if you have
 
 ### Method documentation (`docs/`)
 
+- [Neuralese: Encoded Intelligence Across Five Knowledge Traditions](docs/research/2026-12-15-neuralese-five-foundations.md) — research position and experimental framework (2026-12-15) · [accessible public article](https://ukadike.github.io/omoluabi/neuralese/five-foundations/)
+
 - [`docs/ssl-method.md`](docs/ssl-method.md) — the care-centered systems method
 - [`docs/operations.md`](docs/operations.md) — Operations of Care
 - [`docs/rule-based-intelligence.md`](docs/rule-based-intelligence.md) — Rule-Based Intelligence
